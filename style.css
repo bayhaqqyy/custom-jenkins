@@ -1,7 +1,6 @@
 /* GANTI LOGO DI HEADER (pojok kiri atas) */
-img[alt="Jenkins"] {
+img[src*="jenkins"] {
     content: url('https://raw.githubusercontent.com/bayhaqqyy/custom-jenkins/main/logo.png') !important;
-    width: 120px;
 }
 
 /* GANTI LOGO DI HALAMAN LOGIN */
