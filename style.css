@@ -1,20 +1,13 @@
-/* GANTI LOGO DI HEADER (pojok kiri atas) */
-img[src*="jenkins"] {
-    content: url('https://raw.githubusercontent.com/bayhaqqyy/custom-jenkins/main/logo.png') !important;
-}
-
-/* GANTI LOGO DI HALAMAN LOGIN */
-.login-logo img {
-    content: url('https://raw.githubusercontent.com/bayhaqqyy/custom-jenkins/main/logo.png') !important;
-    width: 150px;
-}
-
-/* FALLBACK (kalau selector beda versi Jenkins) */
-#jenkins-head-icon {
-    content: url('https://raw.githubusercontent.com/bayhaqqyy/custom-jenkins/main/logo.png') !important;
-}
-
-/* OPTIONAL: hide logo lama biar clean */
-.login-logo {
-    background: none !important;
-}
+<style>
+    .simple-page .logo {
+        background-image: url('https://www.jenkins.io/images/logos/snow/snow.png');
+        background-repeat: no-repeat;
+        background-position: 50% 0;
+        height: 350px;
+        background-size: contain;
+    }
+    .simple-page form {
+        width: unset;
+        max-width: unset;
+    }
+</style>
